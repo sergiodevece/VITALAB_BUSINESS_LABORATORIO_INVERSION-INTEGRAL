@@ -9,8 +9,8 @@ Los resultados esperados se fijan antes de probar el software. El oráculo es la
 | Caso | Qué comprueba | Estado |
 | --- | --- | --- |
 | **A · Ciclo completo** | Apertura, aportaciones y reparto 50/30/20, operaciones de mercado, comisiones, rescates, gasto, cierre y pagos fiscales. | QA reproducido y candidato local aceptado por Dirección. |
-| **B · Valoración, FIFO y riesgo** | Segunda aportación al valor vigente, rescate parcial con imputación a los lotes más antiguos y venta previa si el límite de exposición lo exige. | QA independiente favorable; pendiente de aceptación. |
-| **C · Concurrencia y recuperación** | Dos rescates que no pueden satisfacerse juntos; solo uno se confirma. Una repetición no mueve el saldo y la recuperación no duplica el efecto. | Previsto; no ejecutado en el bloque A. |
+| **B · Valoración, FIFO y riesgo** | Segunda aportación al valor vigente, rescate parcial con imputación a los lotes más antiguos y venta previa si el límite de exposición lo exige. | QA independiente favorable; aceptado como hito técnico local. |
+| **C · Concurrencia y recuperación** | Dos rescates que no pueden satisfacerse juntos; solo uno se confirma. Una repetición no mueve el saldo y la recuperación no duplica el efecto. | En desarrollo; A y B son regresiones obligatorias. |
 
 ## Resultado del candidato A · 16 de diciembre de 2026
 
@@ -40,9 +40,9 @@ Dos reproducciones independientes desde el candidato local, en PostgreSQL: **4/4
 
 La traza de B confirma que se espera sin pagar ni consumir lotes cuando la exposición proyectada supera el límite. Solo se confirma el pago tras la venta autorizada y la actualización de la ventana. La exposición final es del 50 %. El coste FIFO es 750 SIM, la ganancia realizada 150 SIM y el impuesto ficticio 30 SIM. Patrimonio final del cliente: 2.170 SIM.
 
-Se reproduce AC-02 además de la regresión AC-01/04/05/06. No se acredita AC-03 ni AC-07 a AC-34. El resultado técnico no equivale a aceptación de B por Dirección.
+Se reproduce AC-02 además de la regresión AC-01/04/05/06. No se acredita AC-03 ni AC-07 a AC-34. Dirección aceptó posteriormente B como hito técnico local.
 
-La revisión documental y aritmética de B fue favorable. Una contraprueba mostró que pagar antes de la venta mantendría los mismos valores finales, pero dejaría temporalmente la exposición por encima del límite. La traza del candidato permite descartar ese orden incorrecto. B sigue pendiente de aceptación de Dirección.
+La revisión documental y aritmética de B fue favorable. Una contraprueba mostró que pagar antes de la venta mantendría los mismos valores finales, pero dejaría temporalmente la exposición por encima del límite. La traza del candidato permite descartar ese orden incorrecto. Dirección autorizó C, que deberá reproducir A y B sobre el mismo candidato.
 
 ## Criterio de aceptación
 

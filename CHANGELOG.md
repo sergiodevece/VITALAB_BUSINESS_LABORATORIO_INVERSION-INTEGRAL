@@ -9,5 +9,5 @@
 - **Implementación.** Codex entrega y congela un candidato local del primer bloque. No hay release ni despliegue.
 - **Validación.** Doty reproduce la entrega con PostgreSQL y concilia contra el oráculo: dos ejecuciones de 10/10. [Resultados y límites](docs/validacion.md).
 - **Decisión de Dirección.** Tras la revisión documental y aritmética favorable de Compañero, se acepta el candidato local de A. Se inicia B en una rama local independiente; reproducir A sobre el candidato B es obligatorio antes de revisarlo. C queda fuera de esta autorización.
-- **QA de B.** Dos reproducciones independientes: 4/4 pruebas de B y 10/10 de A en el mismo candidato, sin alterar la referencia de A. El caso B queda pendiente de aceptación; C no se ha iniciado.
+- **QA de B.** Dos reproducciones independientes: 4/4 pruebas de B y 10/10 de A en el mismo candidato, sin alterar la referencia de A. Dirección acepta B y autoriza C en una rama nueva, con regresión obligatoria de A y B. C ya está en desarrollo; todavía no hay resultado.
 - **Registro público.** Se crea el índice y se incorpora una síntesis de arquitectura, alcance, pruebas e hitos, separada del expediente de trabajo privado.
