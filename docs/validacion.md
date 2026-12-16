@@ -52,6 +52,8 @@ En cuatro carreras efectivamente solapadas se comprobó el bloqueo entre conexio
 
 Se verificaron el reenvío idempotente, el conflicto de carga distinta, los fallos controlados antes y después de confirmar, y la recuperación de una concesión vencida sin duplicar efectos económicos. Esto acredita AC-03 y el control de AC-04 en C, además de las regresiones de A y B. No acredita restauración de copias ni disponibilidad de un servicio. La aceptación de C corresponde a Dirección.
 
+La revisión documental y aritmética de C fue favorable. Su contraprueba explica por qué comprobar el saldo actual no basta en un reintento: la operación ya confirmada debe devolver el resultado original, incluso cuando queden menos participaciones que las solicitadas. Las doce secuencias teóricas de la revisión no son ejecuciones adicionales del producto. En conjunto, A, B y C respaldan AC-01 a AC-06 en los escenarios probados; quedan 28 criterios por acreditar y C sigue pendiente de aceptación de Dirección.
+
 ## Criterio de aceptación
 
 Cada revisión se vincula a su candidato exacto, entorno, migraciones y salidas originales. Se separan las pruebas del implementador, la reproducción independiente y la aceptación humana. Un saldo inconsistente, un efecto económico parcial o duplicado, o una operación sin permiso impide aceptar el recorrido afectado. Una prueba pendiente nunca se contabiliza como aprobada.
