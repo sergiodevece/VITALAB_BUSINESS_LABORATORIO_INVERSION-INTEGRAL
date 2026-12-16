@@ -9,7 +9,7 @@ Los resultados esperados se fijan antes de probar el software. El oráculo es la
 | Caso | Qué comprueba | Estado |
 | --- | --- | --- |
 | **A · Ciclo completo** | Apertura, aportaciones y reparto 50/30/20, operaciones de mercado, comisiones, rescates, gasto, cierre y pagos fiscales. | QA reproducido y candidato local aceptado por Dirección. |
-| **B · Valoración, FIFO y riesgo** | Segunda aportación al valor vigente, rescate parcial con imputación a los lotes más antiguos y venta previa si el límite de exposición lo exige. | Autorizado por Dirección; ejecución pendiente. |
+| **B · Valoración, FIFO y riesgo** | Segunda aportación al valor vigente, rescate parcial con imputación a los lotes más antiguos y venta previa si el límite de exposición lo exige. | En desarrollo; pendiente de QA del candidato con la regresión completa de A. |
 | **C · Concurrencia y recuperación** | Dos rescates que no pueden satisfacerse juntos; solo uno se confirma. Una repetición no mueve el saldo y la recuperación no duplica el efecto. | Previsto; no ejecutado en el bloque A. |
 
 ## Resultado del candidato A · 16 de diciembre de 2026

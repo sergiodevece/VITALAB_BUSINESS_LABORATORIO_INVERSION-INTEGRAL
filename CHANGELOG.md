@@ -8,5 +8,5 @@
 - **Decisión de alcance.** Se autoriza primero el libro SIM y el ciclo A en un entorno local separado. La tesis es verificar pronto la partida doble, la reversión de operaciones incompletas y la prevención de cobros duplicados, antes de introducir complejidad adicional.
 - **Implementación.** Codex entrega y congela un candidato local del primer bloque. No hay release ni despliegue.
 - **Validación.** Doty reproduce la entrega con PostgreSQL y concilia contra el oráculo: dos ejecuciones de 10/10. [Resultados y límites](docs/validacion.md).
-- **Decisión de Dirección.** Tras la revisión documental y aritmética favorable de Compañero, se acepta el candidato local de A. Se autoriza B con regresión de A; B todavía no se ha ejecutado. C queda fuera de esta autorización.
+- **Decisión de Dirección.** Tras la revisión documental y aritmética favorable de Compañero, se acepta el candidato local de A. Se inicia B en una rama local independiente; reproducir A sobre el candidato B es obligatorio antes de revisarlo. C queda fuera de esta autorización.
 - **Registro público.** Se crea el índice y se incorpora una síntesis de arquitectura, alcance, pruebas e hitos, separada del expediente de trabajo privado.

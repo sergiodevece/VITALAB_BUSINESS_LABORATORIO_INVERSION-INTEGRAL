@@ -6,7 +6,7 @@
 
 ## Estado · 16 de diciembre de 2026
 
-El **caso A**, un ciclo contable completo, tiene un candidato local congelado. El QA separado de la implementación reprodujo **10/10 pruebas dos veces** sobre PostgreSQL y cotejó **17 valores finales** contra un oráculo previo. Compañero emitió una revisión documental y aritmética favorable; Dirección aceptó el bloque A y autorizó B. No se ha iniciado la ejecución de B.
+El **caso A**, un ciclo contable completo, tiene un candidato local congelado. El QA separado de la implementación reprodujo **10/10 pruebas dos veces** sobre PostgreSQL y cotejó **17 valores finales** contra un oráculo previo. Compañero emitió una revisión documental y aritmética favorable; Dirección aceptó el bloque A y autorizó B. B está en desarrollo; debe repetir todos los controles de A antes de revisión.
 
 El caso B (valoración, FIFO y límites tras un rescate), el caso C (concurrencia y recuperación), la interfaz web/móvil y la IA de producto no se acreditan con este bloque. No hay despliegue ni versión pública ejecutable.
 
