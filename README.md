@@ -1,0 +1,21 @@
+# Laboratorio de Inversión Integral
+
+**VITALAB Business · Experimento de ingeniería de software**
+
+¿Qué podemos automatizar en la operativa de una gestora ficticia sin perder el control sobre cada movimiento? Este proyecto simula aportaciones, carteras, comisiones, rescates, gastos y liquidaciones, con un libro contable auditable. Todo opera en **SIM**, una unidad ficticia: no hay dinero real, clientes reales, conexiones bancarias ni órdenes a intermediarios. No es un servicio ni una recomendación de inversión.
+
+## Estado · 16 de diciembre de 2026
+
+El **caso A**, un ciclo contable completo, tiene un candidato local congelado. El QA separado de la implementación reprodujo **10/10 pruebas dos veces** sobre PostgreSQL y cotejó **17 valores finales** contra un oráculo previo. La revisión de arquitectura y la aceptación de Dirección siguen pendientes.
+
+El caso B (valoración, FIFO y límites tras un rescate), el caso C (concurrencia y recuperación), la interfaz web/móvil y la IA de producto no se acreditan con este bloque. No hay despliegue ni versión pública ejecutable.
+
+## Documentación
+
+- [Arquitectura y alcance](docs/arquitectura.md)
+- [Plan de validación y resultados](docs/validacion.md)
+- [Historial de hitos y decisiones](CHANGELOG.md)
+
+Este repositorio es el registro público del proyecto. Los originales de trabajo, el código del candidato y la evidencia detallada permanecen en custodia privada. Cualquier futura publicación de código o artefactos se decidirá por separado.
+
+**VITALAB — Tecnología creada desde la experiencia humana real.**
