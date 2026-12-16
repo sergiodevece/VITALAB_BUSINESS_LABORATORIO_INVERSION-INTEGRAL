@@ -9,7 +9,7 @@ Los resultados esperados se fijan antes de probar el software. El oráculo es la
 | Caso | Qué comprueba | Estado |
 | --- | --- | --- |
 | **A · Ciclo completo** | Apertura, aportaciones y reparto 50/30/20, operaciones de mercado, comisiones, rescates, gasto, cierre y pagos fiscales. | QA reproducido y candidato local aceptado por Dirección. |
-| **B · Valoración, FIFO y riesgo** | Segunda aportación al valor vigente, rescate parcial con imputación a los lotes más antiguos y venta previa si el límite de exposición lo exige. | En desarrollo; pendiente de QA del candidato con la regresión completa de A. |
+| **B · Valoración, FIFO y riesgo** | Segunda aportación al valor vigente, rescate parcial con imputación a los lotes más antiguos y venta previa si el límite de exposición lo exige. | QA independiente favorable; pendiente de aceptación. |
 | **C · Concurrencia y recuperación** | Dos rescates que no pueden satisfacerse juntos; solo uno se confirma. Una repetición no mueve el saldo y la recuperación no duplica el efecto. | Previsto; no ejecutado en el bloque A. |
 
 ## Resultado del candidato A · 16 de diciembre de 2026
@@ -28,11 +28,19 @@ El candidato de Codex se reprodujo independientemente desde un TAR verificado y 
 
 **Cobertura reproducida:** AC-01, recorrido completo; AC-04, repetición y conflicto de petición; AC-05, reversión de toda la asignación al fallar el segundo tramo; AC-06, prevención de comisiones e impuestos duplicados. Los controles auxiliares de la suite no acreditan por sí solos otras filas de la matriz.
 
-**Pendiente:** AC-02, AC-03 y AC-07 a AC-34. Incluyen, entre otros, cambios de tarifa y periodo, excepciones de precisión y fiscalidad, control de información futura, identidad y autorización en web, recuperación, pausa y reanudación, PWA móvil e inferencia real. Una política programada no cuenta como evidencia de IA.
+**Fuera de la reproducción del caso A:** AC-02, AC-03 y AC-07 a AC-34. Incluyen, entre otros, cambios de tarifa y periodo, excepciones de precisión y fiscalidad, control de información futura, identidad y autorización en web, recuperación, pausa y reanudación, PWA móvil e inferencia real. Una política programada no cuenta como evidencia de IA.
 
 ## Revisión y decisión
 
 Compañero recalculó 27 referencias intermedias y los 17 valores finales a partir del oráculo original; todos coincidieron. Su revisión fue documental y aritmética, no una nueva ejecución ni una inspección de código. Dirección aceptó A y autorizó B el 16 de diciembre. La aceptación no se extiende a las demás filas ni al producto completo.
+
+## QA del candidato B · 16 de diciembre de 2026
+
+Dos reproducciones independientes desde el candidato local, en PostgreSQL: **4/4 pruebas de B** y **10/10 de la regresión original de A** por ejecución. Se cotejaron 18 valores finales de B y se volvieron a cotejar los 17 de A contra las referencias originales.
+
+La traza de B confirma que se espera sin pagar ni consumir lotes cuando la exposición proyectada supera el límite. Solo se confirma el pago tras la venta autorizada y la actualización de la ventana. La exposición final es del 50 %. El coste FIFO es 750 SIM, la ganancia realizada 150 SIM y el impuesto ficticio 30 SIM. Patrimonio final del cliente: 2.170 SIM.
+
+Se reproduce AC-02 además de la regresión AC-01/04/05/06. No se acredita AC-03 ni AC-07 a AC-34. El resultado técnico no equivale a aceptación de B por Dirección.
 
 ## Criterio de aceptación
 
