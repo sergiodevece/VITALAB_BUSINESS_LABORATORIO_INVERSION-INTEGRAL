@@ -1,0 +1,12 @@
+# Historial del proyecto
+
+[Volver al índice](README.md)
+
+## 2026-12-16 · Arranque y candidato del caso A
+
+- **Mandato.** Se abre un laboratorio de inversión exclusivamente ficticio. Se definen tres escenarios de referencia y se conserva su oráculo antes de las pruebas.
+- **Decisión de alcance.** Se autoriza primero el libro SIM y el ciclo A en un entorno local separado. La tesis es verificar pronto la partida doble, la reversión de operaciones incompletas y la prevención de cobros duplicados, antes de introducir complejidad adicional.
+- **Implementación.** Codex entrega y congela un candidato local del primer bloque. No hay release ni despliegue.
+- **Validación.** Doty reproduce la entrega con PostgreSQL y concilia contra el oráculo: dos ejecuciones de 10/10. [Resultados y límites](docs/validacion.md).
+- **Punto de parada.** Revisión de Compañero y aceptación de Dirección pendientes. Los bloques B y C quedan fuera de esta autorización.
+- **Registro público.** Se crea el índice y se incorpora una síntesis de arquitectura, alcance, pruebas e hitos, separada del expediente de trabajo privado.
