@@ -10,7 +10,7 @@ Los resultados esperados se fijan antes de probar el software. El oráculo es la
 | --- | --- | --- |
 | **A · Ciclo completo** | Apertura, aportaciones y reparto 50/30/20, operaciones de mercado, comisiones, rescates, gasto, cierre y pagos fiscales. | QA reproducido y candidato local aceptado por Dirección. |
 | **B · Valoración, FIFO y riesgo** | Segunda aportación al valor vigente, rescate parcial con imputación a los lotes más antiguos y venta previa si el límite de exposición lo exige. | QA independiente favorable; aceptado como hito técnico local. |
-| **C · Concurrencia y recuperación** | Dos rescates que no pueden satisfacerse juntos; solo uno se confirma. Una repetición no mueve el saldo y la recuperación no duplica el efecto. | QA independiente favorable, incluidas las regresiones de A y B; pendiente de aceptación. |
+| **C · Concurrencia y recuperación** | Dos rescates que no pueden satisfacerse juntos; solo uno se confirma. Una repetición no mueve el saldo y la recuperación no duplica el efecto. | QA independiente favorable, incluidas las regresiones de A y B; aceptado como hito técnico local. |
 
 ## Resultado del candidato A · 16 de diciembre de 2026
 
@@ -50,9 +50,13 @@ Dos reproducciones independientes desde el candidato local, en PostgreSQL: **19/
 
 En cuatro carreras efectivamente solapadas se comprobó el bloqueo entre conexiones independientes. Cada carrera terminó con un único rescate de 800 SIM y un rechazo por participaciones insuficientes, sin segundos pagos. Quedaron 800 SIM y 2 participaciones para el cliente; 200 SIM y 2 emitidas en la cartera, sin impuesto, ganancia ni reservas residuales.
 
-Se verificaron el reenvío idempotente, el conflicto de carga distinta, los fallos controlados antes y después de confirmar, y la recuperación de una concesión vencida sin duplicar efectos económicos. Esto acredita AC-03 y el control de AC-04 en C, además de las regresiones de A y B. No acredita restauración de copias ni disponibilidad de un servicio. La aceptación de C corresponde a Dirección.
+Se verificaron el reenvío idempotente, el conflicto de carga distinta, los fallos controlados antes y después de confirmar, y la recuperación de una concesión vencida sin duplicar efectos económicos. Esto acredita AC-03 y el control de AC-04 en C, además de las regresiones de A y B. No acredita restauración de copias ni disponibilidad de un servicio. Dirección aceptó C tras revisar esta evidencia.
 
-La revisión documental y aritmética de C fue favorable. Su contraprueba explica por qué comprobar el saldo actual no basta en un reintento: la operación ya confirmada debe devolver el resultado original, incluso cuando queden menos participaciones que las solicitadas. Las doce secuencias teóricas de la revisión no son ejecuciones adicionales del producto. En conjunto, A, B y C respaldan AC-01 a AC-06 en los escenarios probados; quedan 28 criterios por acreditar y C sigue pendiente de aceptación de Dirección.
+La revisión documental y aritmética de C fue favorable. Su contraprueba explica por qué comprobar el saldo actual no basta en un reintento: la operación ya confirmada debe devolver el resultado original, incluso cuando queden menos participaciones que las solicitadas. Las doce secuencias teóricas de la revisión no son ejecuciones adicionales del producto. En conjunto, A, B y C respaldan AC-01 a AC-06 en los escenarios probados; quedan 28 criterios por acreditar y Dirección aceptó C como hito técnico local, sin autorizar otra fase.
+
+## Regresión conjunta obligatoria
+
+Cada candidato nuevo debe reproducir A, B y C sobre la misma revisión y con escenarios aislados, desde una extracción limpia de un artefacto cotejado con su commit. Son 19 controles originales: 10 de A, 4 de B y 5 de C; las pruebas nuevas se cuentan por separado. Una regresión impide aceptar el candidato y obliga a repetir A, B y C después de corregir. Si falta evidencia, el control queda pendiente. Los resultados históricos no acreditan el código nuevo.
 
 ## Criterio de aceptación
 
