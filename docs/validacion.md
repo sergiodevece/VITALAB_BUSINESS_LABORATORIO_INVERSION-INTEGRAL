@@ -56,7 +56,11 @@ La revisión documental y aritmética de C fue favorable. Su contraprueba explic
 
 ## Bloque D · límites y cierres económicos
 
-En desarrollo a partir de la referencia aceptada A, B y C. Se añaden 38 escenarios previstos (22 de entradas y riesgo, 6 de periodos y rescates, 10 de empresa y liquidaciones), que concretan 15 criterios adicionales. Las 19 pruebas de regresión conjunta se contabilizan aparte. Ningún criterio de D está acreditado todavía. Si todos se acreditan, la cobertura de escenarios ascenderá de 6 a 21 de los 34 criterios del contrato.
+Dos reproducciones independientes desde el candidato local, en PostgreSQL: **38/38 escenarios por ejecución** (22 de entradas y riesgo, 6 de periodos y rescates, 10 de empresa y liquidaciones), cubiertos por 19 métodos nuevos. Las **19 regresiones originales de A, B y C** pasaron en cada ejecución y se contabilizan por separado. Se contrastaron 198 campos y 376 cortes por ejecución.
+
+Los casos prueban, entre otros, que se distinguen falta de saldo y exceso de exposición; se descartan precios de otro instante; se paga el último residuo exacto; se libera una reserva solo una vez; y una comisión pendiente tributa al cobrarse, sin contar dos veces el patrimonio gestionado. Una regresión de cobro único se detectó y corrigió antes de congelar el candidato.
+
+Sobre este candidato hay evidencia técnica para **21 de 34 criterios**, no aceptación de producto. D espera la decisión de Dirección. No se acredita web/PWA, integración de IA, recuperación de producción o rendimiento a escala.
 
 ## Regresión conjunta obligatoria
 

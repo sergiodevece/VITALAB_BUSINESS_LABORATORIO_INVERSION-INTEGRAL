@@ -8,7 +8,7 @@
 
 El **caso A**, un ciclo contable completo, tiene un candidato local congelado. El QA separado de la implementación reprodujo **10/10 pruebas dos veces** sobre PostgreSQL y cotejó **17 valores finales** contra un oráculo previo. Compañero emitió una revisión documental y aritmética favorable; Dirección aceptó el bloque A y autorizó B. El **caso B** tiene un candidato local con QA independiente: 4/4 pruebas de B y 10/10 de regresión de A en dos ejecuciones. Dirección ha aceptado B como hito técnico local y ha autorizado C.
 
-El **caso C** tiene QA independiente favorable: dos ejecuciones de 19/19 pruebas, incluidas las regresiones de A y B. Dirección ha aceptado C como hito técnico local. A, B y C forman la regresión obligatoria de cada nuevo candidato. Se acreditan 6 de 34 criterios del contrato. D está en desarrollo: 38 escenarios para 15 criterios sobre límites y cierres económicos. Interfaz web/móvil e IA quedan fuera de D. No hay despliegue ni versión pública ejecutable.
+El **caso C** tiene QA independiente favorable: dos ejecuciones de 19/19 pruebas, incluidas las regresiones de A y B. Dirección ha aceptado C como hito técnico local. A, B y C forman la regresión obligatoria de cada nuevo candidato. A, B y C permanecen aceptados como hitos locales; D todavía no. **D tiene QA independiente favorable**: 38/38 escenarios, dos veces, además de las 19 regresiones originales. D aporta evidencia técnica para 15 criterios más, **21 de 34** en total sobre el mismo candidato, pendiente de aceptación. Interfaz web/móvil e IA quedan fuera de D. No hay despliegue ni versión pública ejecutable.
 
 ## Documentación
 

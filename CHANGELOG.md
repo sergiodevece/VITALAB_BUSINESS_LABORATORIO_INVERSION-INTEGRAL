@@ -4,7 +4,7 @@
 
 ## 2026-12-16 · Inicio del bloque D
 
-- Dirección abre el bloque de límites y cierres del motor económico. Se parte de A, B y C aceptados, con su regresión conjunta obligatoria. No hay resultados de D todavía ni publicación de código.
+- Dirección abre el bloque de límites y cierres del motor económico. Se parte de A, B y C aceptados, con su regresión conjunta obligatoria. QA independiente favorable: dos ejecuciones con los 38 escenarios de D y la regresión ABC completa. D queda congelado para revisión, sin aceptación ni publicación de código.
 
 ## 2026-12-16 · Arranque y candidato del caso A
 
