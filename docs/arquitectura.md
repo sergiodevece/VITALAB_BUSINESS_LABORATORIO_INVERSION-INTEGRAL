@@ -30,4 +30,4 @@ Una gestora administra tres carteras para clientes ficticios. También tiene caj
 
 ## Límites vigentes
 
-Primer bloque: un recorrido mecánico, con datos sintéticos, periodo único y rescate íntegro. El candidato queda congelado; no presupone la aprobación de otro bloque. Acceso móvil, inferencia real, tolerancia a fallos y operación autónoma no se han acreditado. No se conectarán servicios bancarios ni se emplearán datos reales en este experimento.
+Primer bloque: un recorrido mecánico, con datos sintéticos, periodo único y rescate íntegro. Dirección aceptó el candidato congelado de A y autorizó B como siguiente bloque, sin ampliar el alcance a C ni al producto completo. Acceso móvil, inferencia real, tolerancia a fallos y operación autónoma no se han acreditado. No se conectarán servicios bancarios ni se emplearán datos reales en este experimento.
