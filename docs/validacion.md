@@ -54,6 +54,10 @@ Se verificaron el reenvío idempotente, el conflicto de carga distinta, los fall
 
 La revisión documental y aritmética de C fue favorable. Su contraprueba explica por qué comprobar el saldo actual no basta en un reintento: la operación ya confirmada debe devolver el resultado original, incluso cuando queden menos participaciones que las solicitadas. Las doce secuencias teóricas de la revisión no son ejecuciones adicionales del producto. En conjunto, A, B y C respaldan AC-01 a AC-06 en los escenarios probados; quedan 28 criterios por acreditar y Dirección aceptó C como hito técnico local, sin autorizar otra fase.
 
+## Bloque D · límites y cierres económicos
+
+En desarrollo a partir de la referencia aceptada A, B y C. Se añaden 38 escenarios previstos (22 de entradas y riesgo, 6 de periodos y rescates, 10 de empresa y liquidaciones), que concretan 15 criterios adicionales. Las 19 pruebas de regresión conjunta se contabilizan aparte. Ningún criterio de D está acreditado todavía. Si todos se acreditan, la cobertura de escenarios ascenderá de 6 a 21 de los 34 criterios del contrato.
+
 ## Regresión conjunta obligatoria
 
 Cada candidato nuevo debe reproducir A, B y C sobre la misma revisión y con escenarios aislados, desde una extracción limpia de un artefacto cotejado con su commit. Son 19 controles originales: 10 de A, 4 de B y 5 de C; las pruebas nuevas se cuentan por separado. Una regresión impide aceptar el candidato y obliga a repetir A, B y C después de corregir. Si falta evidencia, el control queda pendiente. Los resultados históricos no acreditan el código nuevo.

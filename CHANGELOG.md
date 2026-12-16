@@ -2,6 +2,10 @@
 
 [Volver al índice](README.md)
 
+## 2026-12-16 · Inicio del bloque D
+
+- Dirección abre el bloque de límites y cierres del motor económico. Se parte de A, B y C aceptados, con su regresión conjunta obligatoria. No hay resultados de D todavía ni publicación de código.
+
 ## 2026-12-16 · Arranque y candidato del caso A
 
 - **Mandato.** Se abre un laboratorio de inversión exclusivamente ficticio. Se definen tres escenarios de referencia y se conserva su oráculo antes de las pruebas.
