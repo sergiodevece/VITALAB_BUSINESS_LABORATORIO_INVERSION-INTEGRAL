@@ -42,6 +42,8 @@ La traza de B confirma que se espera sin pagar ni consumir lotes cuando la expos
 
 Se reproduce AC-02 además de la regresión AC-01/04/05/06. No se acredita AC-03 ni AC-07 a AC-34. El resultado técnico no equivale a aceptación de B por Dirección.
 
+La revisión documental y aritmética de B fue favorable. Una contraprueba mostró que pagar antes de la venta mantendría los mismos valores finales, pero dejaría temporalmente la exposición por encima del límite. La traza del candidato permite descartar ese orden incorrecto. B sigue pendiente de aceptación de Dirección.
+
 ## Criterio de aceptación
 
 Cada revisión se vincula a su candidato exacto, entorno, migraciones y salidas originales. Se separan las pruebas del implementador, la reproducción independiente y la aceptación humana. Un saldo inconsistente, un efecto económico parcial o duplicado, o una operación sin permiso impide aceptar el recorrido afectado. Una prueba pendiente nunca se contabiliza como aprobada.
