@@ -2,6 +2,13 @@
 
 [Volver al índice](README.md)
 
+## 2026-12-31 · Consolidación documental E–G
+
+- D se aceptó como hito técnico local (21/34). El 16 de diciembre E alcanzó 52/52 dos veces en QA independiente y Dirección aceptó AC-21 (22/34).
+- El 17 de diciembre F alcanzó 69/69 dos veces y recibió aceptación técnica local (28/34).
+- G alcanzó 83/83 dos veces sin inferencia real; su aceptación y AC-30 siguen pendientes, al igual que AC-18. Se registran por separado las limitaciones del ensayo de Gemma.
+- Se incorporan capturas originales de los recorridos SIM de F y sus huellas, sin publicar código, oráculos ni trazas privadas. [Balance de validación](docs/validacion.md#bloques-e-f-y-g--balance-del-31-de-diciembre-de-2026).
+
 ## 2026-12-16 · Inicio del bloque D
 
 - Dirección abre el bloque de límites y cierres del motor económico. Se parte de A, B y C aceptados, con su regresión conjunta obligatoria. QA independiente favorable: dos ejecuciones con los 38 escenarios de D y la regresión ABC completa. D queda congelado para revisión, sin aceptación ni publicación de código.
